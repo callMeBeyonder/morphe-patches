@@ -1,3 +1,9 @@
+## [1.24.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.23.0...v1.24.0) (2026-12-05)
+
+### ✨ New Features
+
+* **healthifyme:** unlock premium workouts and disable update nags ([e6d7625](https://github.com/callMeBeyonder/morphe-patches/commit/e6d7625c7e0516eaf0b41e9c62680d183fea19b8))
+
 ## [1.23.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.22.0...v1.23.0) (2026-12-01)
 
 ### ✨ New Features
