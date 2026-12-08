@@ -1,3 +1,9 @@
+## [1.28.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.27.0...v1.28.0) (2026-12-08)
+
+### ✨ New Features
+
+* **kbmh:** add PairIP bypass and premium unlock patches ([544c89c](https://github.com/callMeBeyonder/morphe-patches/commit/544c89cc43fec58e7c735ae7b1f6bff9256ff712))
+
 ## [1.27.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.26.0...v1.27.0) (2026-12-08)
 
 ### ✨ New Features

@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.27.0",
+  "version": "1.28.0",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -180,6 +180,37 @@
                 "ARMEABI_V7A": 2026110901,
                 "X86_64": 2026110901,
                 "X86": 2026110901
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable PairIP license check",
+      "description": "Disables the PairIP Play licence and installer check so a re-signed build launches instead of opening the Play Store listing or shutting itself down after 30 seconds. Required for every build of this app.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.palmatech.kettlebells_client",
+          "name": "KBMH+ - Kettlebell Workouts",
+          "description": null,
+          "apkFileType": "XAPK_REQUIRED",
+          "appIconColor": "#B0F040",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.1",
+              "versionCodes": {
+                "ARM64_V8A": 239,
+                "ARMEABI_V7A": 239,
+                "X86_64": 239,
+                "X86": 239
               },
               "isExperimental": false,
               "minSdk": null,
@@ -970,6 +1001,37 @@
             {
               "version": "1.8.1",
               "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Unlocks KBMH+ premium features that are gated on RevenueCat entitlements by injecting active entitlement entries into the `EntitlementInfos` and `CustomerInfo` maps the `purchases_flutter` bridge serialises for Dart, and by appending synthetic product ids to `activeSubscriptions`. The account's real server-side entitlement is left untouched. Requires the PairIP patch to launch.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.palmatech.kettlebells_client",
+          "name": "KBMH+ - Kettlebell Workouts",
+          "description": null,
+          "apkFileType": "XAPK_REQUIRED",
+          "appIconColor": "#B0F040",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.1",
+              "versionCodes": {
+                "ARM64_V8A": 239,
+                "ARMEABI_V7A": 239,
+                "X86_64": 239,
+                "X86": 239
+              },
               "isExperimental": false,
               "minSdk": null,
               "description": null

@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-08T16:41:45",
-  "description": "## [1.27.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.26.0...v1.27.0) (2026-12-08)\n\n### ✨ New Features\n\n* **calisthenicslab:** add Pro unlock patches ([69ca70e](https://github.com/callMeBeyonder/morphe-patches/commit/69ca70e483338af4a0f637aa82181657e19c9029))",
-  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.27.0/patches-1.27.0.mpp",
+  "created_at": "2026-12-08T16:59:31",
+  "description": "## [1.28.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.27.0...v1.28.0) (2026-12-08)\n\n### ✨ New Features\n\n* **kbmh:** add PairIP bypass and premium unlock patches ([544c89c](https://github.com/callMeBeyonder/morphe-patches/commit/544c89cc43fec58e7c735ae7b1f6bff9256ff712))",
+  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.28.0/patches-1.28.0.mpp",
   "signature_download_url": "",
-  "version": "1.27.0"
+  "version": "1.28.0"
 }

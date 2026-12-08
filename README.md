@@ -16,7 +16,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.27.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.27.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;41 patches total
+> **[v1.28.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.28.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;43 patches total
 
 **Apps at a glance:**
 
@@ -37,6 +37,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | [Home workouts BeStronger](#app-home-workouts-bestronger) | 7.6.9 | XAPK |  | 1 |
 | [JuggernautAI](#app-juggernautai) | 3.1.0 | APKS |  | 2 |
 | [Jump Rope Challenge](#app-jump-rope-challenge) | 1.8.1 | XAPK |  | 1 |
+| [KBMH+ - Kettlebell Workouts](#app-kbmh-kettlebell-workouts) | 5.2.1 | XAPK |  | 2 |
 | [MacroFactor](#app-macrofactor) | 5.8.13 | XAPK | 🔒 | 2 |
 | [MacroFactor Workouts](#app-macrofactor-workouts) | 1.5.0 | XAPK | 🔒 | 1 |
 | [Marathon 26.2](#app-marathon-26-2) | 2.58 | APK |  | 1 |
@@ -297,6 +298,23 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | Patch | Description | Options |
 |----------|----------------|-----------|
 | **Unlock Premium** | Unlocks all premium content by forcing every premium gate ("true"===this.state.premium) and every premium flag seed to true in the web bundle. |  |
+
+</details>
+
+<a id="app-kbmh-kettlebell-workouts"></a>
+<details>
+<summary>KBMH+ - Kettlebell Workouts&nbsp;&nbsp;•&nbsp;&nbsp;2 patches&nbsp;&nbsp;•&nbsp;&nbsp;XAPK</summary>
+<br>
+
+**Supported versions:**
+
+| 5.2.1 |
+| :---: |
+
+| Patch | Description | Options |
+|----------|----------------|-----------|
+| **Disable PairIP license check** | Disables the PairIP Play licence and installer check so a re-signed build launches instead of opening the Play Store listing or shutting itself down after 30 seconds. Required for every build of this app. |  |
+| **Unlock Premium** | Unlocks KBMH+ premium features that are gated on RevenueCat entitlements by injecting active entitlement entries into the `EntitlementInfos` and `CustomerInfo` maps the `purchases_flutter` bridge serialises for Dart, and by appending synthetic product ids to `activeSubscriptions`. The account's real server-side entitlement is left untouched. Requires the PairIP patch to launch. |  |
 
 </details>
 
