@@ -16,7 +16,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.25.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.25.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;38 patches total
+> **[v1.26.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.26.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;39 patches total
 
 **Apps at a glance:**
 
@@ -25,6 +25,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | [Alpha Progression](#app-alpha-progression) | 7.7.1 | APKM |  | 2 |
 | [Boostcamp](#app-boostcamp) | 267 | XAPK |  | 1 |
 | [C25K](#app-c25k) | 144.27 | APK |  | 1 |
+| [Calisteniapp](#app-calisteniapp) | 26.11.0 | XAPK |  | 1 |
 | [Carbon](#app-carbon) | 2.77.6010 | XAPK |  | 1 |
 | [Couch to 10K](#app-couch-to-10k) | 117.19 | APK |  | 1 |
 | [CRICFy TV](#app-cricfy-tv) | 7.5 | APK |  | 5 |
@@ -92,6 +93,22 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | Patch | Description | Options |
 |----------|----------------|-----------|
 | **Unlock Premium** | Unlocks the Zen Unlimited Pass features: removes ads and enables workout stats, workouts, music, height/weight and achievement stats. |  |
+
+</details>
+
+<a id="app-calisteniapp"></a>
+<details>
+<summary>Calisteniapp&nbsp;&nbsp;•&nbsp;&nbsp;1 patch&nbsp;&nbsp;•&nbsp;&nbsp;XAPK</summary>
+<br>
+
+**Supported versions:**
+
+| 26.11.0 |
+| :---: |
+
+| Patch | Description | Options |
+|----------|----------------|-----------|
+| **Unlock Calisteniapp Pro** | Unlocks Calisteniapp Pro by redirecting the Pro flag of the Dart AOT snapshot (libapp.so) from the locked pool object to the unlocked one. arm64-v8a only; the stock snapshot words are verified before patching. |  |
 
 </details>
 

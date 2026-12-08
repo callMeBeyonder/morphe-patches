@@ -1,3 +1,9 @@
+## [1.26.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.25.0...v1.26.0) (2026-12-08)
+
+### ✨ New Features
+
+* **calisteniapp:** add Unlock Pro patch ([72cf736](https://github.com/callMeBeyonder/morphe-patches/commit/72cf73653cf7a75f44ad7c1f628bc8fbf64cdefc))
+
 ## [1.25.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.24.0...v1.25.0) (2026-12-05)
 
 ### ✨ New Features
