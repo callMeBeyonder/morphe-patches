@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-08T11:43:56",
-  "description": "## [1.26.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.25.0...v1.26.0) (2026-12-08)\n\n### ✨ New Features\n\n* **calisteniapp:** add Unlock Pro patch ([72cf736](https://github.com/callMeBeyonder/morphe-patches/commit/72cf73653cf7a75f44ad7c1f628bc8fbf64cdefc))",
-  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.26.0/patches-1.26.0.mpp",
+  "created_at": "2026-12-08T16:41:45",
+  "description": "## [1.27.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.26.0...v1.27.0) (2026-12-08)\n\n### ✨ New Features\n\n* **calisthenicslab:** add Pro unlock patches ([69ca70e](https://github.com/callMeBeyonder/morphe-patches/commit/69ca70e483338af4a0f637aa82181657e19c9029))",
+  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.27.0/patches-1.27.0.mpp",
   "signature_download_url": "",
-  "version": "1.26.0"
+  "version": "1.27.0"
 }

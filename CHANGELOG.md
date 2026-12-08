@@ -1,3 +1,9 @@
+## [1.27.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.26.0...v1.27.0) (2026-12-08)
+
+### ✨ New Features
+
+* **calisthenicslab:** add Pro unlock patches ([69ca70e](https://github.com/callMeBeyonder/morphe-patches/commit/69ca70e483338af4a0f637aa82181657e19c9029))
+
 ## [1.26.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.25.0...v1.26.0) (2026-12-08)
 
 ### ✨ New Features

@@ -16,7 +16,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.26.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.26.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;39 patches total
+> **[v1.27.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.27.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;41 patches total
 
 **Apps at a glance:**
 
@@ -26,6 +26,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | [Boostcamp](#app-boostcamp) | 267 | XAPK |  | 1 |
 | [C25K](#app-c25k) | 144.27 | APK |  | 1 |
 | [Calisteniapp](#app-calisteniapp) | 26.11.0 | XAPK |  | 1 |
+| [Calisthenics Lab](#app-calisthenics-lab) | 2026.11.9 | APK |  | 2 |
 | [Carbon](#app-carbon) | 2.77.6010 | XAPK |  | 1 |
 | [Couch to 10K](#app-couch-to-10k) | 117.19 | APK |  | 1 |
 | [CRICFy TV](#app-cricfy-tv) | 7.5 | APK |  | 5 |
@@ -109,6 +110,23 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | Patch | Description | Options |
 |----------|----------------|-----------|
 | **Unlock Calisteniapp Pro** | Unlocks Calisteniapp Pro by redirecting the Pro flag of the Dart AOT snapshot (libapp.so) from the locked pool object to the unlocked one. arm64-v8a only; the stock snapshot words are verified before patching. |  |
+
+</details>
+
+<a id="app-calisthenics-lab"></a>
+<details>
+<summary>Calisthenics Lab&nbsp;&nbsp;•&nbsp;&nbsp;2 patches&nbsp;&nbsp;•&nbsp;&nbsp;APK</summary>
+<br>
+
+**Supported versions:**
+
+| 2026.11.9 |
+| :---: |
+
+| Patch | Description | Options |
+|----------|----------------|-----------|
+| **Disable PairIP license check** | Disables the PairIP Play licence and installer check so a re-signed build launches instead of opening the Play Store listing or shutting itself down after 30 seconds. Required for every build of this app. |  |
+| **Unlock Calisthenics Lab Pro** | Unlocks Calisthenics Lab Pro by injecting an active `Pro` RevenueCat entitlement into the `CustomerInfo` map the `purchases_flutter` bridge already serialises for every Dart-side call. The real customer info, RevenueCat's native paywall UI and the account's server-side entitlement are left untouched. Requires the PairIP patch to launch. |  |
 
 </details>
 
