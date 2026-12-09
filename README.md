@@ -5,7 +5,7 @@
 Custom patches by beyonder for apps I like.
 
 > [!IMPORTANT]
-> **Root required: StrongLifts, MacroFactor, MacroFactor Workouts.** These apps are signature-bound (StrongLifts is also shielded by Google Play PairIP), so the patched build must be mounted over the genuine Play-signed install — a normal sideload will not run.
+> **Root required: StrongLifts, MacroFactor, MacroFactor Workouts, Apneo.** These apps must be mounted over the genuine Play-signed install — a normal sideload will not work (StrongLifts is also shielded by Google Play PairIP; Apneo's Google Sign-In is bound to the original signing certificate).
 
 ### How to use these patches
 
