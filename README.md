@@ -16,13 +16,14 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.28.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.28.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;43 patches total
+> **[v1.29.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.29.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;44 patches total
 
 **Apps at a glance:**
 
 | App | Versions | Input | Root | Patches |
 | --- | --- | :---: | :---: | :---: |
 | [Alpha Progression](#app-alpha-progression) | 7.7.1 | APKM |  | 2 |
+| [Apneo](#app-apneo) | 1.5.13827 | XAPK | 🔒 | 1 |
 | [Boostcamp](#app-boostcamp) | 267 | XAPK |  | 1 |
 | [C25K](#app-c25k) | 144.27 | APK |  | 1 |
 | [Calisteniapp](#app-calisteniapp) | 26.11.0 | XAPK |  | 1 |
@@ -63,6 +64,22 @@ Patches are pinned to the versions shown below. A newer app version may not work
 |----------|----------------|-----------|
 | **Bypass PairIP checks**<br>*(off by default)* | Disables PairIP's native VM, signature check and Play licence verdicts so a re-signed build does not open the Play Store listing or crash, and restores the VM-relocated string literals captured from the genuine build. Experimental: three VM-virtualized receiver/background methods fall back to default return values. |  |
 | **Unlock Pro** | Unlocks all Pro features by forcing the web app's own client-side subscription gate (`proVersion.isActive` and the `pro-version` body class) to active. RevenueCat, Play Billing and the account's real server-side entitlement are left untouched. |  |
+
+</details>
+
+<a id="app-apneo"></a>
+<details>
+<summary>Apneo&nbsp;&nbsp;•&nbsp;&nbsp;1 patch&nbsp;&nbsp;•&nbsp;&nbsp;XAPK&nbsp;&nbsp;•&nbsp;&nbsp;🔒 root</summary>
+<br>
+
+**Supported versions:**
+
+| 1.5.13827 |
+| :---: |
+
+| Patch | Description | Options |
+|----------|----------------|-----------|
+| **Unlock Apneo Pro (Root)** | Unlocks all Pro features by forcing the web app's profile funnel (`fromRemoteUserProfile`) to report `subscriptionState=Subscribed` and `lockState=Unlocked`, regardless of the server-computed entitlement. Also falls back to Firebase guest sign-in (anonymous, then a generated email/password account) when Google Sign-In fails (e.g. on re-signed builds whose SHA-1 is not registered in the developer's Firebase project). Server-side receipt validation is left untouched. Requires root: use a mount install so Google Sign-In still sees the original signing certificate (standalone re-signed builds fail its SHA-1 check, and this project's Anonymous/Email providers are disabled). |  |
 
 </details>
 

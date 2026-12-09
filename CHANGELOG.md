@@ -1,3 +1,9 @@
+## [1.29.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.28.0...v1.29.0) (2026-12-09)
+
+### ✨ New Features
+
+* **apneo:** add Unlock Pro (Root) patch ([7d2480f](https://github.com/callMeBeyonder/morphe-patches/commit/7d2480f3823289b980781d4561d6f7eabfc70821))
+
 ## [1.28.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.27.0...v1.28.0) (2026-12-08)
 
 ### ✨ New Features
