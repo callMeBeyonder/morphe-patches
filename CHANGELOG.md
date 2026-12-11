@@ -1,3 +1,9 @@
+## [1.30.1](https://github.com/callMeBeyonder/morphe-patches/compare/v1.30.0...v1.30.1) (2026-12-11)
+
+### 🐛 Bug Fixes
+
+* **stamina:** use full app name in compatibility ([c341814](https://github.com/callMeBeyonder/morphe-patches/commit/c34181414209f2b79836f5cbf48d2e3d7a9cc09e))
+
 ## [1.30.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.29.0...v1.30.0) (2026-12-11)
 
 ### ✨ New Features
