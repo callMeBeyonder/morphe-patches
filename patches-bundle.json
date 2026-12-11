@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T05:37:49",
-  "description": "## [1.29.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.28.0...v1.29.0) (2026-12-09)\n\n### ✨ New Features\n\n* **apneo:** add Unlock Pro (Root) patch ([7d2480f](https://github.com/callMeBeyonder/morphe-patches/commit/7d2480f3823289b980781d4561d6f7eabfc70821))",
-  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.29.0/patches-1.29.0.mpp",
+  "created_at": "2026-12-11T16:49:11",
+  "description": "## [1.30.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.29.0...v1.30.0) (2026-12-11)\n\n### ✨ New Features\n\n* **stamina:** add Unlock Pro and PairIP license check patches ([c77b6c3](https://github.com/callMeBeyonder/morphe-patches/commit/c77b6c3aacb2d0f6e24db8203bb5c39d52306917))",
+  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.30.0/patches-1.30.0.mpp",
   "signature_download_url": "",
-  "version": "1.29.0"
+  "version": "1.30.0"
 }
