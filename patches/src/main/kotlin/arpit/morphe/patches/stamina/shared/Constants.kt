@@ -6,7 +6,7 @@ import app.morphe.patcher.patch.Compatibility
 
 object Constants {
     val COMPATIBILITY_STAMINA = Compatibility(
-        name = "Stamina",
+        name = "Stamina Triathlon Training",
         packageName = "com.shuowang.stamina",
         // Play ships the app as an APKS bundle (base APK plus ABI and density
         // splits, pulled from the device). The base APK carries no native
