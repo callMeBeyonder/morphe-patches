@@ -180,13 +180,15 @@ val unlockPremiumPatch = bytecodePatch(
         //
         val micronutrientsLockGetter = MicroNutrientsIsLockedFingerprint.method
 
-        // The hunt found exactly two readers of this getter (`FoodQuantityPickerFragment`
-        // and `OnlineFoodQuantityPickerFragment$Companion`). Fail loudly if that changes,
-        // so a future build cannot silently keep a lock path unpatched.
+        // Two readers in 31.5/31.6 (`FoodQuantityPickerFragment` and
+        // `OnlineFoodQuantityPickerFragment$Companion`); v32.0 removed the offline picker,
+        // so only `OnlineFoodQuantityPickerFragment` remains (1 call site). Fail loudly
+        // on any other count, so a future build cannot silently keep a lock path
+        // unpatched.
         val callSites = countCallSitesOf(micronutrientsLockGetter)
-        check(callSites == 2) {
-            "Expected the micronutrient lock getter to have exactly 2 call sites, " +
-                "found $callSites."
+        check(callSites == 1 || callSites == 2) {
+            "Expected the micronutrient lock getter to have 1 (v32.0) or 2 (v31.5/v31.6) " +
+                "call sites, found $callSites."
         }
 
         micronutrientsLockGetter.addInstructions(
