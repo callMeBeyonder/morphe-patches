@@ -16,7 +16,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.33.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.33.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;48 patches total
+> **[v1.34.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.34.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;48 patches total
 
 **Apps at a glance:**
 
@@ -35,7 +35,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | [Gravl](#app-gravl) | 1.55.6 | APKS |  | 1 |
 | [Gym Day](#app-gym-day) | 1.62.0 | APK |  | 2 |
 | [Half Marathon 13.1](#app-half-marathon-13-1) | 96.03 | APK |  | 1 |
-| [HealthifyMe](#app-healthifyme) | v31.5<br>v31.6 | XAPK |  | 5 |
+| [HealthifyMe](#app-healthifyme) | v31.5<br>v31.6<br>v32.0 | XAPK |  | 5 |
 | [Home workouts BeStronger](#app-home-workouts-bestronger) | 7.6.9 | XAPK |  | 1 |
 | [JuggernautAI](#app-juggernautai) | 3.1.0 | APKS |  | 2 |
 | [Jump Rope Challenge](#app-jump-rope-challenge) | 1.8.1 | XAPK |  | 1 |
@@ -274,8 +274,8 @@ Patches are pinned to the versions shown below. A newer app version may not work
 
 **Supported versions:**
 
-| v31.5 | v31.6 |
-| :---: | :---: |
+| v31.5 | v31.6 | v32.0 |
+| :---: | :---: | :---: |
 
 | Patch | Description | Options |
 |----------|----------------|-----------|

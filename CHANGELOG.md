@@ -1,3 +1,9 @@
+## [1.34.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.33.0...v1.34.0) (2026-12-18)
+
+### ✨ New Features
+
+* **healthifyme:** support HealthifyMe v32.0 ([db0345e](https://github.com/callMeBeyonder/morphe-patches/commit/db0345e18f136a053b4d784eaf29065136511cf9))
+
 ## [1.33.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.32.0...v1.33.0) (2026-12-18)
 
 ### ✨ New Features
