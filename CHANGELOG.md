@@ -1,3 +1,9 @@
+## [1.33.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.32.0...v1.33.0) (2026-12-18)
+
+### ✨ New Features
+
+* **hypertrophy:** support RP Hypertrophy 1.12.0 ([4b11d63](https://github.com/callMeBeyonder/morphe-patches/commit/4b11d6389dcb6be0dd91d594ba4db13c88b171b3))
+
 ## [1.32.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.31.0...v1.32.0) (2026-12-17)
 
 ### ✨ New Features

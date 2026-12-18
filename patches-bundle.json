@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-17T12:49:08",
-  "description": "## [1.32.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.31.0...v1.32.0) (2026-12-17)\n\n### ✨ New Features\n\n* **gravl:** add Unlock Gravl Pro patch for 1.55.6 ([fffc7d9](https://github.com/callMeBeyonder/morphe-patches/commit/fffc7d962124e02b50f8c91d7f8bb3cae9812e7f))",
-  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.32.0/patches-1.32.0.mpp",
+  "created_at": "2026-12-18T10:35:10",
+  "description": "## [1.33.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.32.0...v1.33.0) (2026-12-18)\n\n### ✨ New Features\n\n* **hypertrophy:** support RP Hypertrophy 1.12.0 ([4b11d63](https://github.com/callMeBeyonder/morphe-patches/commit/4b11d6389dcb6be0dd91d594ba4db13c88b171b3))",
+  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.33.0/patches-1.33.0.mpp",
   "signature_download_url": "",
-  "version": "1.32.0"
+  "version": "1.33.0"
 }
