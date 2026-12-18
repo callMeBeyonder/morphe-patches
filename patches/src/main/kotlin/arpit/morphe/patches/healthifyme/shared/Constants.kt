@@ -21,6 +21,10 @@ object Constants {
             ),
             AppTarget(
                 version = "v31.6"
+            ),
+            AppTarget(
+                // Version as reported by the phone install (versionCode 1135).
+                version = "v32.0"
             )
         )
     )

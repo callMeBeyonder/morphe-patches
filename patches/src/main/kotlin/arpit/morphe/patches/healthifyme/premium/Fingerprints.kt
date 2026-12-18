@@ -536,13 +536,13 @@ object RiaInsightShouldShowLockStateFingerprint : Fingerprint(
  *
  * `K()` is the only caller of that interactor method in this screen, and its only call
  * site is `AllNutrientsActivity.m51255l6()` (dashboard/insight "all nutrients" entry).
- * Getter shape (verified for both versions): `.registers 2`, `public final`,
+ * Getter shape (verified for all versions): `.registers 2`, `public final`,
  * `iget-object` the interactor field, `invoke-interface ->b()Z`, `move-result`, `return`.
  * The interactor's package changed in 31.6, so the call is matched by shape rather than
- * by its obfuscated type.
+ * by its obfuscated type. The getter name is not pinned: it is `K()` in 31.5/31.6 and
+ * `L()` in 32.0, and it is the only `()Z` method of the class in every version.
  */
 object AllNutrientsLockedStateFingerprint : Fingerprint(
-    name = "K",
     accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
     returnType = "Z",
     parameters = emptyList(),
