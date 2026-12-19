@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.36.0",
+  "version": "1.37.0",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -1325,7 +1325,7 @@
     },
     {
       "name": "Unlock Pro (Root)",
-      "description": "Unlocks all Pro and PowerPack features. Requires root: the patched build must be mounted over the genuine Play-signed install — a normal sideload will not run.",
+      "description": "Unlocks all Pro and PowerPack features by forcing the StrongLifts 4.4.2 PurchaseStatus entitlement to active Pro with the PowerPack past purchase. Requires root and mount: the patched build must be mounted over the genuine Play-signed install; a re-signed sideload is not supported.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -1338,7 +1338,33 @@
           "signatures": null,
           "targets": [
             {
-              "version": "4.4.1",
+              "version": "4.4.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Pro (Sideload)",
+      "description": "Unlocks all Pro and PowerPack features by forcing the StrongLifts 4.4.2 PurchaseStatus entitlement to active Pro with the PowerPack past purchase. For a normal re-signed sideload install (no root): disables PairIP and restores its relocated string literals and virtualized lifecycle methods from a capture of the genuine build. Not for root + mount installs.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.stronglifts.app",
+          "name": "StrongLifts",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#D22E2E",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "4.4.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
