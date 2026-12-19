@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.34.0",
+  "version": "1.35.0",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -47,20 +47,6 @@
           "appIconColor": "#21695C",
           "signatures": null,
           "targets": [
-            {
-              "version": "v31.5",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "v31.6",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
             {
               "version": "v32.0",
               "versionCodes": null,
@@ -305,20 +291,6 @@
           "signatures": null,
           "targets": [
             {
-              "version": "v31.5",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "v31.6",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
               "version": "v32.0",
               "versionCodes": null,
               "isExperimental": false,
@@ -441,7 +413,7 @@
     },
     {
       "name": "Remove analytics",
-      "description": "Stops Firebase Analytics and CleverTap reporting, AppsFlyer attribution, and Facebook automatic app events/advertiser-ID collection. CleverTap push/in-app initialisation is disabled; crash reporting and Branch deep links are kept.",
+      "description": "Stops Firebase Analytics and CleverTap event reporting, AppsFlyer attribution and property/UID collection, and Facebook automatic app events/advertiser-ID collection. CleverTap push/in-app initialisation is disabled by default (an option keeps CleverTap campaigns with events still off); first-party HME analytics is optionally blocked. Crash reporting and Branch deep links are kept.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -454,20 +426,6 @@
           "signatures": null,
           "targets": [
             {
-              "version": "v31.5",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "v31.6",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
               "version": "v32.0",
               "versionCodes": null,
               "isExperimental": false,
@@ -477,7 +435,26 @@
           ]
         }
       ],
-      "options": []
+      "options": [
+        {
+          "key": "keepCleverTapCampaigns",
+          "title": "Keep CleverTap push/in-app campaigns",
+          "description": "Initialises CleverTap and keeps login/profile, location, FCM token, lifecycle callbacks and push rendering so CleverTap push/in-app campaigns work, while still disabling the CleverTap event funnel. Note: CleverTap then still receives identity/profile data, location and device token.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        },
+        {
+          "key": "blockHmeAnalytics",
+          "title": "Block first-party HME analytics",
+          "description": "Also disables the app's own analytics uploads to analytics.healthifyme.com by forcing the hme_analytics_enabled preference check off. Off by default to keep existing behaviour.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        }
+      ]
     },
     {
       "name": "Remove bandwidth sharing (CashRaven)",
@@ -1037,7 +1014,7 @@
     },
     {
       "name": "Unlock Premium",
-      "description": "Unlocks premium and freemium features in the app, including the full macro and micronutrient breakdown for food items and the dashboard freemium card locks, locked-state CTAs (e.g. \"Unlock Macros\"), and the expired-trial tag chips. Server-delivered content such as diet plans, coaching, and AI features may still require a real subscription.",
+      "description": "Unlocks premium and freemium features in the app, including the full macro and micronutrient breakdown, dashboard freemium card locks, locked-state CTAs (e.g. \"Unlock Macros\"), expired-trial tag chips, Insights upsell banners and \"out of free Suggestions\" cards, the SnapHome expired-trial banner, and the meal/calorie-budget editor and budget edit lock states, and the food-log \"Unlock Suggestions\" meal-suggestion lock. Server-delivered content such as diet plans, coaching, and AI features may still require a real subscription.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -1049,20 +1026,6 @@
           "appIconColor": "#21695C",
           "signatures": null,
           "targets": [
-            {
-              "version": "v31.5",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "v31.6",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
             {
               "version": "v32.0",
               "versionCodes": null,
@@ -1414,20 +1377,6 @@
           "appIconColor": "#21695C",
           "signatures": null,
           "targets": [
-            {
-              "version": "v31.5",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "v31.6",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
             {
               "version": "v32.0",
               "versionCodes": null,

@@ -1,3 +1,9 @@
+## [1.35.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.34.0...v1.35.0) (2026-12-19)
+
+### ✨ New Features
+
+* **healthifyme:** complete paywall sweep and analytics options ([0f01afe](https://github.com/callMeBeyonder/morphe-patches/commit/0f01afe75e5f2b81f59a1ed31dd425e2996a047e))
+
 ## [1.34.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.33.0...v1.34.0) (2026-12-18)
 
 ### ✨ New Features
