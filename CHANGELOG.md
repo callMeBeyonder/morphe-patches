@@ -1,3 +1,9 @@
+## [1.42.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.41.0...v1.42.0) (2026-12-23)
+
+### ✨ New Features
+
+* **macrofactor:** support diet 5.8.16 only ([f9e2a99](https://github.com/callMeBeyonder/morphe-patches/commit/f9e2a99146caba63cb8e9265ca36190c0f94da72))
+
 ## [1.41.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.40.0...v1.41.0) (2026-12-23)
 
 ### ✨ New Features

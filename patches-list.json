@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.41.0",
+  "version": "1.42.0",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -616,20 +616,13 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.8.15",
+              "version": "5.8.16",
               "versionCodes": {
-                "ARM64_V8A": 898,
-                "ARMEABI_V7A": 898,
-                "X86_64": 898,
-                "X86": 898
+                "ARM64_V8A": 899,
+                "ARMEABI_V7A": 899,
+                "X86_64": 899,
+                "X86": 899
               },
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "5.8.13",
-              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1293,27 +1286,13 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.8.15",
+              "version": "5.8.16",
               "versionCodes": {
-                "ARM64_V8A": 898,
-                "ARMEABI_V7A": 898,
-                "X86_64": 898,
-                "X86": 898
+                "ARM64_V8A": 899,
+                "ARMEABI_V7A": 899,
+                "X86_64": 899,
+                "X86": 899
               },
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "5.8.13",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "5.8.11",
-              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
