@@ -1,3 +1,9 @@
+## [1.41.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.40.0...v1.41.0) (2026-12-23)
+
+### ✨ New Features
+
+* **bestronger:** add support for version 7.8.2 (683) ([1b3369f](https://github.com/callMeBeyonder/morphe-patches/commit/1b3369f41240eae8cd499a44e9ba0a1d4129bbd8))
+
 ## [1.40.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.39.0...v1.40.0) (2026-12-23)
 
 ### ✨ New Features

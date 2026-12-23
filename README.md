@@ -16,7 +16,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.40.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.40.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;51 patches total
+> **[v1.41.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.41.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;51 patches total
 
 **Apps at a glance:**
 
@@ -36,7 +36,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | [Gym Day](#app-gym-day) | 1.62.0 | APK |  | 2 |
 | [Half Marathon 13.1](#app-half-marathon-13-1) | 96.03 | APK |  | 1 |
 | [HealthifyMe](#app-healthifyme) | v32.0 | XAPK |  | 5 |
-| [Home workouts BeStronger](#app-home-workouts-bestronger) | 7.6.9 | XAPK |  | 1 |
+| [Home workouts BeStronger](#app-home-workouts-bestronger) | 7.8.2 | APKS |  | 1 |
 | [JuggernautAI](#app-juggernautai) | 3.1.0 | APKS |  | 2 |
 | [Jump Rope Challenge](#app-jump-rope-challenge) | 1.8.1 | XAPK |  | 1 |
 | [KBMH+ - Kettlebell Workouts](#app-kbmh-kettlebell-workouts) | 5.2.1 | XAPK |  | 2 |
@@ -290,17 +290,17 @@ Patches are pinned to the versions shown below. A newer app version may not work
 
 <a id="app-home-workouts-bestronger"></a>
 <details>
-<summary>Home workouts BeStronger&nbsp;&nbsp;•&nbsp;&nbsp;1 patch&nbsp;&nbsp;•&nbsp;&nbsp;XAPK</summary>
+<summary>Home workouts BeStronger&nbsp;&nbsp;•&nbsp;&nbsp;1 patch&nbsp;&nbsp;•&nbsp;&nbsp;APKS</summary>
 <br>
 
 **Supported versions:**
 
-| 7.6.9 |
+| 7.8.2 |
 | :---: |
 
 | Patch | Description | Options |
 |----------|----------------|-----------|
-| **Unlock BeStronger Pro** | Unlocks BeStronger Pro by injecting an active `BeStronger Pro` RevenueCat entitlement into the `CustomerInfo` map the React Native bridge already builds, and by no-opping the legacy purchase sync that can fail on a re-signed build. RevenueCat's native paywall UI and the account's real server-side entitlement are left untouched. |  |
+| **Unlock BeStronger Pro** | Unlocks BeStronger Pro by appending a synthetic Play Billing purchase for the annual Pro product to the purchase list react-native-iap hands to JavaScript, and by keeping the billing callback from failing the flow on a re-signed build. |  |
 
 </details>
 

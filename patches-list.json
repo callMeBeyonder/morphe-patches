@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.40.0",
+  "version": "1.41.0",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -706,7 +706,7 @@
     },
     {
       "name": "Unlock BeStronger Pro",
-      "description": "Unlocks BeStronger Pro by injecting an active `BeStronger Pro` RevenueCat entitlement into the `CustomerInfo` map the React Native bridge already builds, and by no-opping the legacy purchase sync that can fail on a re-signed build. RevenueCat's native paywall UI and the account's real server-side entitlement are left untouched.",
+      "description": "Unlocks BeStronger Pro by appending a synthetic Play Billing purchase for the annual Pro product to the purchase list react-native-iap hands to JavaScript, and by keeping the billing callback from failing the flow on a re-signed build.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -714,17 +714,17 @@
           "packageName": "com.shvagerfm.bestronger",
           "name": "Home workouts BeStronger",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS_REQUIRED",
           "appIconColor": "#FF4134",
           "signatures": null,
           "targets": [
             {
-              "version": "7.6.9",
+              "version": "7.8.2",
               "versionCodes": {
-                "ARM64_V8A": 670,
-                "ARMEABI_V7A": 670,
-                "X86_64": 670,
-                "X86": 670
+                "ARM64_V8A": 683,
+                "ARMEABI_V7A": 683,
+                "X86_64": 683,
+                "X86": 683
               },
               "isExperimental": false,
               "minSdk": null,
