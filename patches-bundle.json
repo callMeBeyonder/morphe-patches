@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-23T08:09:30",
-  "description": "## [1.39.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.38.0...v1.39.0) (2026-12-23)\n\n### ✨ New Features\n\n* **boostcamp:** add support for version 273 ([14cfc8c](https://github.com/callMeBeyonder/morphe-patches/commit/14cfc8c922212e4c4aab0f48d901b545d4bedccc))",
-  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.39.0/patches-1.39.0.mpp",
+  "created_at": "2026-12-23T09:49:19",
+  "description": "## [1.40.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.39.0...v1.40.0) (2026-12-23)\n\n### ✨ New Features\n\n* **c262:** add support for version 2.61 ([658a71f](https://github.com/callMeBeyonder/morphe-patches/commit/658a71f70aea8d00d327992706bc3279f9c89325))",
+  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.40.0/patches-1.40.0.mpp",
   "signature_download_url": "",
-  "version": "1.39.0"
+  "version": "1.40.0"
 }

@@ -1,3 +1,9 @@
+## [1.40.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.39.0...v1.40.0) (2026-12-23)
+
+### ✨ New Features
+
+* **c262:** add support for version 2.61 ([658a71f](https://github.com/callMeBeyonder/morphe-patches/commit/658a71f70aea8d00d327992706bc3279f9c89325))
+
 ## [1.39.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.38.0...v1.39.0) (2026-12-23)
 
 ### ✨ New Features
