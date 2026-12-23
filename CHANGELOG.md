@@ -1,3 +1,9 @@
+## [1.44.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.43.0...v1.44.0) (2026-12-23)
+
+### ✨ New Features
+
+* **lyfta:** add premium unlock for 1.628 ([af677bc](https://github.com/callMeBeyonder/morphe-patches/commit/af677bc5a1b54fc9fbfda1929eedf54729d739c6))
+
 ## [1.43.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.42.1...v1.43.0) (2026-12-23)
 
 ### ✨ New Features

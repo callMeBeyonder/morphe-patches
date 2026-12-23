@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-23T15:46:33",
-  "description": "## [1.43.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.42.1...v1.43.0) (2026-12-23)\n\n### ✨ New Features\n\n* **hybridcalisthenics:** add premium unlock and Expo OTA disable patches for 3.49.0 ([5a28ac1](https://github.com/callMeBeyonder/morphe-patches/commit/5a28ac1c29ed1c5ba95bf355a826a7734de169d0))\n* **macrofactor:** support Workouts 1.6.0 only ([f927a79](https://github.com/callMeBeyonder/morphe-patches/commit/f927a79cbf63943051c30b761370c2308f183eeb))",
-  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.43.0/patches-1.43.0.mpp",
+  "created_at": "2026-12-23T16:21:45",
+  "description": "## [1.44.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.43.0...v1.44.0) (2026-12-23)\n\n### ✨ New Features\n\n* **lyfta:** add premium unlock for 1.628 ([af677bc](https://github.com/callMeBeyonder/morphe-patches/commit/af677bc5a1b54fc9fbfda1929eedf54729d739c6))",
+  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.44.0/patches-1.44.0.mpp",
   "signature_download_url": "",
-  "version": "1.43.0"
+  "version": "1.44.0"
 }

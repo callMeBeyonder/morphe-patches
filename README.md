@@ -16,7 +16,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.43.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.43.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;55 patches total
+> **[v1.44.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.44.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;57 patches total
 
 **Apps at a glance:**
 
@@ -41,6 +41,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | [JuggernautAI](#app-juggernautai) | 3.1.0 | APKS |  | 2 |
 | [Jump Rope Challenge](#app-jump-rope-challenge) | 1.8.1 | XAPK |  | 1 |
 | [KBMH+ - Kettlebell Workouts](#app-kbmh-kettlebell-workouts) | 5.2.1 | XAPK |  | 2 |
+| [Lyfta](#app-lyfta) | 1.628 | APKS | 🔒 | 2 |
 | [MacroFactor](#app-macrofactor) | 5.8.16 | XAPK | 🔒 | 2 |
 | [MacroFactor Workouts](#app-macrofactor-workouts) | 1.6.0 | XAPK | 🔒 | 2 |
 | [Marathon 26.2](#app-marathon-26-2) | 2.61 | APK |  | 1 |
@@ -371,6 +372,23 @@ Patches are pinned to the versions shown below. A newer app version may not work
 |----------|----------------|-----------|
 | **Disable PairIP license check** | Disables the PairIP Play licence and installer check so a re-signed build launches instead of opening the Play Store listing or shutting itself down after 30 seconds. Required for every build of this app. |  |
 | **Unlock Premium** | Unlocks KBMH+ premium features that are gated on RevenueCat entitlements by injecting active entitlement entries into the `EntitlementInfos` and `CustomerInfo` maps the `purchases_flutter` bridge serialises for Dart, and by appending synthetic product ids to `activeSubscriptions`. The account's real server-side entitlement is left untouched. Requires the PairIP patch to launch. |  |
+
+</details>
+
+<a id="app-lyfta"></a>
+<details>
+<summary>Lyfta&nbsp;&nbsp;•&nbsp;&nbsp;2 patches&nbsp;&nbsp;•&nbsp;&nbsp;APKS&nbsp;&nbsp;•&nbsp;&nbsp;🔒 root</summary>
+<br>
+
+**Supported versions:**
+
+| 1.628 |
+| :---: |
+
+| Patch | Description | Options |
+|----------|----------------|-----------|
+| **Unlock Premium (Root)** | Unlocks all premium features by forcing the local subscription access state to "premium". Requires root and mount: the patched build must be mounted over the genuine Play-signed install; a re-signed sideload is not supported because Lyfta 1.628 is protected by PairIP Variant C. |  |
+| **Unlock Premium (Sideload)** | Unlocks all premium features on a normal re-signed sideload (no root) by disabling PairIP, restoring the 1,339 VM-relocated strings and the 20 virtualized method stubs from the captured 1.628 build, and forcing the local subscription access state to "premium". Not for root + mount installs. |  |
 
 </details>
 
