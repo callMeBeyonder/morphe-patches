@@ -1,3 +1,9 @@
+## [1.38.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.37.1...v1.38.0) (2026-12-23)
+
+### ✨ New Features
+
+* **tracked:** add Unlock Premium and PairIP license check patches for 8.6.3 ([e03c9c5](https://github.com/callMeBeyonder/morphe-patches/commit/e03c9c5d4a1349343365e40a4e6ded6adb728f59))
+
 ## [1.37.1](https://github.com/callMeBeyonder/morphe-patches/compare/v1.37.0...v1.37.1) (2026-12-23)
 
 ### 🐛 Bug Fixes
