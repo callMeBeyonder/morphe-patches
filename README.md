@@ -16,7 +16,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.38.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.38.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;51 patches total
+> **[v1.39.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.39.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;51 patches total
 
 **Apps at a glance:**
 
@@ -24,7 +24,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | --- | --- | :---: | :---: | :---: |
 | [Alpha Progression](#app-alpha-progression) | 7.7.1 | APKM |  | 2 |
 | [Apneo](#app-apneo) | 1.5.13827 | XAPK | 🔒 | 1 |
-| [Boostcamp](#app-boostcamp) | 267 | XAPK |  | 1 |
+| [Boostcamp](#app-boostcamp) | 273<br>267 | XAPK |  | 1 |
 | [C25K](#app-c25k) | 144.27 | APK |  | 1 |
 | [Calisteniapp](#app-calisteniapp) | 26.11.0 | XAPK |  | 1 |
 | [Calisthenics Lab](#app-calisthenics-lab) | 2026.11.9 | APK |  | 2 |
@@ -93,8 +93,8 @@ Patches are pinned to the versions shown below. A newer app version may not work
 
 **Supported versions:**
 
-| 267 |
-| :---: |
+| 273 | 267 |
+| :---: | :---: |
 
 | Patch | Description | Options |
 |----------|----------------|-----------|

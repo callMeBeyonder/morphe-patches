@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-23T06:58:22",
-  "description": "## [1.38.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.37.1...v1.38.0) (2026-12-23)\n\n### ✨ New Features\n\n* **tracked:** add Unlock Premium and PairIP license check patches for 8.6.3 ([e03c9c5](https://github.com/callMeBeyonder/morphe-patches/commit/e03c9c5d4a1349343365e40a4e6ded6adb728f59))",
-  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.38.0/patches-1.38.0.mpp",
+  "created_at": "2026-12-23T08:09:30",
+  "description": "## [1.39.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.38.0...v1.39.0) (2026-12-23)\n\n### ✨ New Features\n\n* **boostcamp:** add support for version 273 ([14cfc8c](https://github.com/callMeBeyonder/morphe-patches/commit/14cfc8c922212e4c4aab0f48d901b545d4bedccc))",
+  "download_url": "https://github.com/callMeBeyonder/morphe-patches/releases/download/v1.39.0/patches-1.39.0.mpp",
   "signature_download_url": "",
-  "version": "1.38.0"
+  "version": "1.39.0"
 }

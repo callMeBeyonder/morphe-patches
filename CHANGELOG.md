@@ -1,3 +1,9 @@
+## [1.39.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.38.0...v1.39.0) (2026-12-23)
+
+### ✨ New Features
+
+* **boostcamp:** add support for version 273 ([14cfc8c](https://github.com/callMeBeyonder/morphe-patches/commit/14cfc8c922212e4c4aab0f48d901b545d4bedccc))
+
 ## [1.38.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.37.1...v1.38.0) (2026-12-23)
 
 ### ✨ New Features

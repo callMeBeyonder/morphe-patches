@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.38.0",
+  "version": "1.39.0",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -873,6 +873,13 @@
           "appIconColor": "#2A2132",
           "signatures": null,
           "targets": [
+            {
+              "version": "273",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "267",
               "versionCodes": null,
