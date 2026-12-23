@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.42.1",
+  "version": "1.43.0",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -125,6 +125,37 @@
           "values": null
         }
       ]
+    },
+    {
+      "name": "Disable Expo OTA updates",
+      "description": "Stops expo-updates from downloading a production JavaScript bundle over the embedded one. Required by the premium bundle patch so a later Expo update cannot replace the patched JavaScript.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.hybridcalisthenics.app",
+          "name": "Hybrid Calisthenics",
+          "description": null,
+          "apkFileType": "APKS_REQUIRED",
+          "appIconColor": "#192951",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "3.49.0",
+              "versionCodes": {
+                "ARM64_V8A": 250420322,
+                "ARMEABI_V7A": 250420322,
+                "X86_64": 250420322,
+                "X86": 250420322
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
     },
     {
       "name": "Disable Expo OTA updates",
@@ -633,6 +664,37 @@
       "options": []
     },
     {
+      "name": "Show Premium in RevenueCat",
+      "description": "Injects an active `Premium` entitlement into the RevenueCat `CustomerInfo` map handed to JavaScript, so the Subscription screen and sale/upsell checks match the main Premium unlock. Server-side account state and the real RevenueCat backend are untouched.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.hybridcalisthenics.app",
+          "name": "Hybrid Calisthenics",
+          "description": null,
+          "apkFileType": "APKS_REQUIRED",
+          "appIconColor": "#192951",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "3.49.0",
+              "versionCodes": {
+                "ARM64_V8A": 250420322,
+                "ARMEABI_V7A": 250420322,
+                "X86_64": 250420322,
+                "X86": 250420322
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Stub App Check tokens",
       "description": "Makes Firebase App Check's Play Integrity token fetch succeed with a throwaway token, so the app no longer reports \"Device integrity can't be verified\". The server still rejects the token, so AI features keep failing there. Client-side check only.",
       "default": false,
@@ -669,24 +731,12 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.5.1",
+              "version": "1.6.0",
               "versionCodes": {
-                "ARM64_V8A": 167,
-                "ARMEABI_V7A": 167,
-                "X86_64": 167,
-                "X86": 167
-              },
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "1.5.0",
-              "versionCodes": {
-                "ARM64_V8A": 164,
-                "ARMEABI_V7A": 164,
-                "X86_64": 164,
-                "X86": 164
+                "ARM64_V8A": 172,
+                "ARMEABI_V7A": 172,
+                "X86_64": 172,
+                "X86": 172
               },
               "isExperimental": false,
               "minSdk": null,
@@ -845,6 +895,37 @@
               },
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Hybrid Calisthenics Premium",
+      "description": "Unlocks Hybrid Calisthenics Premium by rewriting every verified `isPremium` property read (and the `hasEbook` read) in the Hermes bytecode bundle to constant true and refreshing the bundle's SHA-1 trailer. The stock bundle is verified before patching. Expo OTA updates are disabled so a downloaded bundle cannot overwrite the patched one. Server-side account state and purchases are not affected.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.hybridcalisthenics.app",
+          "name": "Hybrid Calisthenics",
+          "description": null,
+          "apkFileType": "APKS_REQUIRED",
+          "appIconColor": "#192951",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "3.49.0",
+              "versionCodes": {
+                "ARM64_V8A": 250420322,
+                "ARMEABI_V7A": 250420322,
+                "X86_64": 250420322,
+                "X86": 250420322
+              },
+              "isExperimental": false,
+              "minSdk": 32,
               "description": null
             }
           ]
@@ -1348,24 +1429,12 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.5.1",
+              "version": "1.6.0",
               "versionCodes": {
-                "ARM64_V8A": 167,
-                "ARMEABI_V7A": 167,
-                "X86_64": 167,
-                "X86": 167
-              },
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "1.5.0",
-              "versionCodes": {
-                "ARM64_V8A": 164,
-                "ARMEABI_V7A": 164,
-                "X86_64": 164,
-                "X86": 164
+                "ARM64_V8A": 172,
+                "ARMEABI_V7A": 172,
+                "X86_64": 172,
+                "X86": 172
               },
               "isExperimental": false,
               "minSdk": null,

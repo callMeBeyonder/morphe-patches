@@ -1,3 +1,10 @@
+## [1.43.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.42.1...v1.43.0) (2026-12-23)
+
+### ✨ New Features
+
+* **hybridcalisthenics:** add premium unlock and Expo OTA disable patches for 3.49.0 ([5a28ac1](https://github.com/callMeBeyonder/morphe-patches/commit/5a28ac1c29ed1c5ba95bf355a826a7734de169d0))
+* **macrofactor:** support Workouts 1.6.0 only ([f927a79](https://github.com/callMeBeyonder/morphe-patches/commit/f927a79cbf63943051c30b761370c2308f183eeb))
+
 ## [1.42.1](https://github.com/callMeBeyonder/morphe-patches/compare/v1.42.0...v1.42.1) (2026-12-23)
 
 ### 🐛 Bug Fixes

@@ -16,7 +16,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.42.1](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.42.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;52 patches total
+> **[v1.43.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.43.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;55 patches total
 
 **Apps at a glance:**
 
@@ -37,11 +37,12 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | [Half Marathon 13.1](#app-half-marathon-13-1) | 96.03 | APK |  | 1 |
 | [HealthifyMe](#app-healthifyme) | v32.0 | XAPK |  | 5 |
 | [Home workouts BeStronger](#app-home-workouts-bestronger) | 7.8.2 | APKS |  | 1 |
+| [Hybrid Calisthenics](#app-hybrid-calisthenics) | 3.49.0 | APKS |  | 3 |
 | [JuggernautAI](#app-juggernautai) | 3.1.0 | APKS |  | 2 |
 | [Jump Rope Challenge](#app-jump-rope-challenge) | 1.8.1 | XAPK |  | 1 |
 | [KBMH+ - Kettlebell Workouts](#app-kbmh-kettlebell-workouts) | 5.2.1 | XAPK |  | 2 |
 | [MacroFactor](#app-macrofactor) | 5.8.16 | XAPK | 🔒 | 2 |
-| [MacroFactor Workouts](#app-macrofactor-workouts) | 1.5.1<br>1.5.0 | XAPK | 🔒 | 2 |
+| [MacroFactor Workouts](#app-macrofactor-workouts) | 1.6.0 | XAPK | 🔒 | 2 |
 | [Marathon 26.2](#app-marathon-26-2) | 2.61 | APK |  | 1 |
 | [MovieBox TV](#app-moviebox-tv) | 1.2.3.1113.03 | APK |  | 5 |
 | [RP Hypertrophy](#app-rp-hypertrophy) | 1.11.0<br>1.12.0 | XAPK |  | 1 |
@@ -305,6 +306,24 @@ Patches are pinned to the versions shown below. A newer app version may not work
 
 </details>
 
+<a id="app-hybrid-calisthenics"></a>
+<details>
+<summary>Hybrid Calisthenics&nbsp;&nbsp;•&nbsp;&nbsp;3 patches&nbsp;&nbsp;•&nbsp;&nbsp;APKS</summary>
+<br>
+
+**Supported versions:**
+
+| 3.49.0 |
+| :---: |
+
+| Patch | Description | Options |
+|----------|----------------|-----------|
+| **Disable Expo OTA updates** | Stops expo-updates from downloading a production JavaScript bundle over the embedded one. Required by the premium bundle patch so a later Expo update cannot replace the patched JavaScript. |  |
+| **Show Premium in RevenueCat** | Injects an active `Premium` entitlement into the RevenueCat `CustomerInfo` map handed to JavaScript, so the Subscription screen and sale/upsell checks match the main Premium unlock. Server-side account state and the real RevenueCat backend are untouched. |  |
+| **Unlock Hybrid Calisthenics Premium** | Unlocks Hybrid Calisthenics Premium by rewriting every verified `isPremium` property read (and the `hasEbook` read) in the Hermes bytecode bundle to constant true and refreshing the bundle's SHA-1 trailer. The stock bundle is verified before patching. Expo OTA updates are disabled so a downloaded bundle cannot overwrite the patched one. Server-side account state and purchases are not affected. |  |
+
+</details>
+
 <a id="app-juggernautai"></a>
 <details>
 <summary>JuggernautAI&nbsp;&nbsp;•&nbsp;&nbsp;2 patches&nbsp;&nbsp;•&nbsp;&nbsp;APKS</summary>
@@ -379,8 +398,8 @@ Patches are pinned to the versions shown below. A newer app version may not work
 
 **Supported versions:**
 
-| 1.5.1 | 1.5.0 |
-| :---: | :---: |
+| 1.6.0 |
+| :---: |
 
 | Patch | Description | Options |
 |----------|----------------|-----------|
