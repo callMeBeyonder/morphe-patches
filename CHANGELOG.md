@@ -1,3 +1,9 @@
+## [1.42.1](https://github.com/callMeBeyonder/morphe-patches/compare/v1.42.0...v1.42.1) (2026-12-23)
+
+### 🐛 Bug Fixes
+
+* **alphaprogression:** register Live Activity plugin for ongoing notifications ([a1d0a91](https://github.com/callMeBeyonder/morphe-patches/commit/a1d0a91c4a4dfbd7e3eccc8c1d4c24d41bfb88b9))
+
 ## [1.42.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.41.0...v1.42.0) (2026-12-23)
 
 ### ✨ New Features

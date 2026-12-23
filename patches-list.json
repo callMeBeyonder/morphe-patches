@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.42.0",
+  "version": "1.42.1",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -324,6 +324,37 @@
             {
               "version": "v32.0",
               "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Enable Live Activity plugin",
+      "description": "Registers the app's unregistered local Capacitor plugin (`AlphaLiveActivityPlugin`), so the persistent rest-timer / Live Update notification is posted during workouts.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.alphaprogression.alphaprogression",
+          "name": "Alpha Progression",
+          "description": null,
+          "apkFileType": "APKM_REQUIRED",
+          "appIconColor": "#0065B3",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "7.7.1",
+              "versionCodes": {
+                "ARM64_V8A": 705,
+                "ARMEABI_V7A": 705,
+                "X86_64": 705,
+                "X86": 705
+              },
               "isExperimental": false,
               "minSdk": null,
               "description": null

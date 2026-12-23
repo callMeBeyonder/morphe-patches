@@ -16,13 +16,13 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.42.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.42.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;51 patches total
+> **[v1.42.1](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.42.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;52 patches total
 
 **Apps at a glance:**
 
 | App | Versions | Input | Root | Patches |
 | --- | --- | :---: | :---: | :---: |
-| [Alpha Progression](#app-alpha-progression) | 7.7.1 | APKM |  | 2 |
+| [Alpha Progression](#app-alpha-progression) | 7.7.1 | APKM |  | 3 |
 | [Apneo](#app-apneo) | 1.5.13827 | XAPK | 🔒 | 1 |
 | [Boostcamp](#app-boostcamp) | 273<br>267 | XAPK |  | 1 |
 | [C25K](#app-c25k) | 144.27 | APK |  | 1 |
@@ -55,7 +55,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 
 <a id="app-alpha-progression"></a>
 <details>
-<summary>Alpha Progression&nbsp;&nbsp;•&nbsp;&nbsp;2 patches&nbsp;&nbsp;•&nbsp;&nbsp;APKM</summary>
+<summary>Alpha Progression&nbsp;&nbsp;•&nbsp;&nbsp;3 patches&nbsp;&nbsp;•&nbsp;&nbsp;APKM</summary>
 <br>
 
 **Supported versions:**
@@ -66,6 +66,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | Patch | Description | Options |
 |----------|----------------|-----------|
 | **Bypass PairIP checks**<br>*(off by default)* | Disables PairIP's native VM, signature check and Play licence verdicts so a re-signed build does not open the Play Store listing or crash, restores the VM-relocated string literals captured from the genuine build, and restores the Capacitor local-notification receivers gutted by the VM bypass. |  |
+| **Enable Live Activity plugin** | Registers the app's unregistered local Capacitor plugin (`AlphaLiveActivityPlugin`), so the persistent rest-timer / Live Update notification is posted during workouts. |  |
 | **Unlock Pro** | Unlocks all Pro features by forcing the web app's own client-side subscription gate (`proVersion.isActive` and the `pro-version` body class) to active. RevenueCat, Play Billing and the account's real server-side entitlement are left untouched. |  |
 
 </details>
