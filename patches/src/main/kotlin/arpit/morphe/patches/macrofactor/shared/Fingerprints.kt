@@ -84,6 +84,8 @@ object BuildCustomerInfoFingerprint : Fingerprint(
  *
  * Re-verified against Workouts 1.5.0 `smali-1.5.0/classes/sf9.smali`:
  * `public static b(Lorg/json/JSONObject;Ljava/util/Date;Le87;Lj51;Z)La51;`, `.registers 22`.
+ *
+ * Re-verified on diet 5.8.16: `hob.c` (`smali-5.8.16/classes/hob.smali`), `.registers 22`.
  */
 object BuildCustomerInfoShapeFingerprint : Fingerprint(
     custom = { method, _ ->
@@ -150,6 +152,8 @@ object GetSignatureHashFingerprint : Fingerprint(
  *
  * Re-verified against Workouts 1.5.0 `smali-1.5.0/classes/iy8.smali`:
  * `public static c(Landroid/content/Context;Ljava/lang/String;)[B`, `.registers 6`.
+ *
+ * Re-verified on diet 5.8.16: `o6b.a` (`smali-5.8.16/classes/o6b.smali`), `.registers 6`.
  */
 object GetSignatureHashShapeFingerprint : Fingerprint(
     custom = { method, _ ->
