@@ -16,7 +16,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.44.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.44.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;57 patches total
+> **[v1.45.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.45.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;58 patches total
 
 **Apps at a glance:**
 
@@ -35,6 +35,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | [Gravl](#app-gravl) | 1.55.6 | APKS |  | 1 |
 | [Gym Day](#app-gym-day) | 1.62.0 | APK |  | 2 |
 | [Half Marathon 13.1](#app-half-marathon-13-1) | 96.03 | APK |  | 1 |
+| [Health Tick](#app-health-tick) | 5.7.4 | APKS |  | 1 |
 | [HealthifyMe](#app-healthifyme) | v32.0 | XAPK |  | 5 |
 | [Home workouts BeStronger](#app-home-workouts-bestronger) | 7.8.2 | APKS |  | 1 |
 | [Hybrid Calisthenics](#app-hybrid-calisthenics) | 3.49.0 | APKS |  | 3 |
@@ -268,6 +269,22 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | Patch | Description | Options |
 |----------|----------------|-----------|
 | **Unlock Premium** | Unlocks the Zen Unlimited Pass: every plan week, the Zen Powered Music Mixes, the member Fitness Plans page and the Settings Unsubscribe entry, and hides the drawer's buy-product item. Billing is untouched. |  |
+
+</details>
+
+<a id="app-health-tick"></a>
+<details>
+<summary>Health Tick&nbsp;&nbsp;•&nbsp;&nbsp;1 patch&nbsp;&nbsp;•&nbsp;&nbsp;APKS</summary>
+<br>
+
+**Supported versions:**
+
+| 5.7.4 |
+| :---: |
+
+| Patch | Description | Options |
+|----------|----------------|-----------|
+| **Unlock Health Tick Premium** | Unlocks Health Tick Premium by forcing the Dart AOT payment status (libapp.so) to onGoingPlan at every verified status write site. Also disables Shorebird OTA auto-updates in shorebird.yaml so an update cannot replace the patched snapshot. arm64-v8a only; build-id and stock words are verified before patching. |  |
 
 </details>
 

@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.44.0",
+  "version": "1.45.0",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -895,6 +895,39 @@
               },
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Health Tick Premium",
+      "description": "Unlocks Health Tick Premium by forcing the Dart AOT payment status (libapp.so) to onGoingPlan at every verified status write site. Also disables Shorebird OTA auto-updates in shorebird.yaml so an update cannot replace the patched snapshot. arm64-v8a only; build-id and stock words are verified before patching.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "in.yoboshu.yoboshu",
+          "name": "Health Tick",
+          "description": null,
+          "apkFileType": "APKS_REQUIRED",
+          "appIconColor": "#8AC746",
+          "signatures": [
+            "c06a491a767a2b3b91fb4bdc1e8bdbd3c46194745d599281189717008d4a39e5"
+          ],
+          "targets": [
+            {
+              "version": "5.7.4",
+              "versionCodes": {
+                "ARM64_V8A": 574,
+                "ARMEABI_V7A": 574,
+                "X86_64": 574,
+                "X86": 574
+              },
+              "isExperimental": false,
+              "minSdk": 26,
               "description": null
             }
           ]
