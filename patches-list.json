@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.49.0",
+  "version": "1.50.0",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -1352,13 +1352,18 @@
           "packageName": "com.joincarbon.nutrition",
           "name": "Carbon",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS_REQUIRED",
           "appIconColor": "#1B1F3B",
           "signatures": null,
           "targets": [
             {
-              "version": "2.77.6010",
-              "versionCodes": null,
+              "version": "2.78.6162",
+              "versionCodes": {
+                "ARM64_V8A": 1633629448,
+                "ARMEABI_V7A": 1633629448,
+                "X86_64": 1633629448,
+                "X86": 1633629448
+              },
               "isExperimental": false,
               "minSdk": null,
               "description": null

@@ -1,3 +1,9 @@
+## [1.50.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.49.0...v1.50.0) (2026-12-30)
+
+### ✨ New Features
+
+* **carbon:** add support for version 2.78.6162 ([887cf92](https://github.com/callMeBeyonder/morphe-patches/commit/887cf9253fc22698a85f70beca6a9b9d3f76c482))
+
 ## [1.49.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.48.0...v1.49.0) (2026-12-30)
 
 ### ✨ New Features

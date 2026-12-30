@@ -16,7 +16,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.49.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.49.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;67 patches total
+> **[v1.50.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.50.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;67 patches total
 
 **Apps at a glance:**
 
@@ -28,7 +28,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | [C25K](#app-c25k) | 144.27 | APK |  | 1 |
 | [Calisteniapp](#app-calisteniapp) | 26.11.0 | XAPK |  | 1 |
 | [Calisthenics Lab](#app-calisthenics-lab) | 2026.11.9 | APK |  | 2 |
-| [Carbon](#app-carbon) | 2.77.6010 | XAPK |  | 1 |
+| [Carbon](#app-carbon) | 2.78.6162 | APKS |  | 1 |
 | [Couch to 10K](#app-couch-to-10k) | 117.19 | APK |  | 1 |
 | [CRICFy TV](#app-cricfy-tv) | 7.5 | APK |  | 5 |
 | [Crossrope](#app-crossrope) | 9.3.9 | XAPK |  | 1 |
@@ -161,12 +161,12 @@ Patches are pinned to the versions shown below. A newer app version may not work
 
 <a id="app-carbon"></a>
 <details>
-<summary>Carbon&nbsp;&nbsp;•&nbsp;&nbsp;1 patch&nbsp;&nbsp;•&nbsp;&nbsp;XAPK</summary>
+<summary>Carbon&nbsp;&nbsp;•&nbsp;&nbsp;1 patch&nbsp;&nbsp;•&nbsp;&nbsp;APKS</summary>
 <br>
 
 **Supported versions:**
 
-| 2.77.6010 |
+| 2.78.6162 |
 | :---: |
 
 | Patch | Description | Options |
