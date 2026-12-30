@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.48.0",
+  "version": "1.49.0",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -1555,6 +1555,37 @@
               },
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Unlocks RP Diet premium access by rewriting the client-side subscription gates in the Hermes bytecode bundle: the onboarding `showSubscribeModal` check that routes to the Subscribe screen, the `validateSubscription` thunk that throws `SubExpiredError` for accounts without a diet subscription, and the periodic `PurchaseManager.check` validator. The stock bundle is verified before patching and the bundle's SHA-1 trailer is refreshed. Server-side account data and Google Play Billing are not affected.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.rp.rpdiet",
+          "name": "RP Diet",
+          "description": null,
+          "apkFileType": "APKS_REQUIRED",
+          "appIconColor": "#EC0915",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.58.10",
+              "versionCodes": {
+                "ARM64_V8A": 3443,
+                "ARMEABI_V7A": 3443,
+                "X86_64": 3443,
+                "X86": 3443
+              },
+              "isExperimental": false,
+              "minSdk": 28,
               "description": null
             }
           ]

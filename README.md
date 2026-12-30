@@ -16,7 +16,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 Patches are pinned to the versions shown below. A newer app version may not work until support is added — open an issue with the app version if a supported app has updated.
 
 <!-- PATCHES_START -->
-> **[v1.48.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.48.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;66 patches total
+> **[v1.49.0](https://github.com/callMeBeyonder/morphe-patches/releases/tag/v1.49.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;67 patches total
 
 **Apps at a glance:**
 
@@ -48,6 +48,7 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | [Marathon 26.2](#app-marathon-26-2) | 2.61 | APK |  | 1 |
 | [Mi Fitness](#app-mi-fitness) | 3.60.0i | APKS |  | 5 |
 | [MovieBox TV](#app-moviebox-tv) | 1.2.3.1113.03 | APK |  | 5 |
+| [RP Diet](#app-rp-diet) | 1.58.10 | APKS |  | 1 |
 | [RP Hypertrophy](#app-rp-hypertrophy) | 1.11.0<br>1.12.0 | XAPK |  | 1 |
 | [Runna](#app-runna) | 8.61.0 | APKS |  | 1 |
 | [Stamina Triathlon Training](#app-stamina-triathlon-training) | 1.24.2 | APKS |  | 2 |
@@ -499,6 +500,22 @@ Patches are pinned to the versions shown below. A newer app version may not work
 | **Prefer highest resolution** | Starts videos at the highest available quality instead of 480p. |  |
 | **Serve requested resolution** | Makes quality selection work: 480p, 720p, 1080p and 4K actually switch to that resolution. |  |
 | **Unlock VIP** | Unlocks VIP-only content and removes region restrictions. |  |
+
+</details>
+
+<a id="app-rp-diet"></a>
+<details>
+<summary>RP Diet&nbsp;&nbsp;•&nbsp;&nbsp;1 patch&nbsp;&nbsp;•&nbsp;&nbsp;APKS</summary>
+<br>
+
+**Supported versions:**
+
+| 1.58.10 |
+| :---: |
+
+| Patch | Description | Options |
+|----------|----------------|-----------|
+| **Unlock Premium** | Unlocks RP Diet premium access by rewriting the client-side subscription gates in the Hermes bytecode bundle: the onboarding `showSubscribeModal` check that routes to the Subscribe screen, the `validateSubscription` thunk that throws `SubExpiredError` for accounts without a diet subscription, and the periodic `PurchaseManager.check` validator. The stock bundle is verified before patching and the bundle's SHA-1 trailer is refreshed. Server-side account data and Google Play Billing are not affected. |  |
 
 </details>
 

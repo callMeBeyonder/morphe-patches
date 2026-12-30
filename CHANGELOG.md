@@ -1,3 +1,9 @@
+## [1.49.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.48.0...v1.49.0) (2026-12-30)
+
+### ✨ New Features
+
+* **rpdiet:** add premium unlock for 1.58.10 ([397392a](https://github.com/callMeBeyonder/morphe-patches/commit/397392a45e35caa681857c7d76cbc2c75cf780a8))
+
 ## [1.48.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.47.0...v1.48.0) (2026-12-29)
 
 ### ✨ New Features
