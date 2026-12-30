@@ -1,3 +1,9 @@
+## [1.51.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.50.0...v1.51.0) (2026-12-30)
+
+### ✨ New Features
+
+* **dayone:** unlock premium ([eca9f48](https://github.com/callMeBeyonder/morphe-patches/commit/eca9f48a1af15df01c364a22a406ff0a63c36fcd))
+
 ## [1.50.0](https://github.com/callMeBeyonder/morphe-patches/compare/v1.49.0...v1.50.0) (2026-12-30)
 
 ### ✨ New Features

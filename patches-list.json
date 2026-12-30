@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.50.0",
+  "version": "1.51.0",
   "patches": [
     {
       "name": "Bypass PairIP checks",
@@ -1067,6 +1067,37 @@
               },
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Day One Premium",
+      "description": "Unlocks the client-side Day One Premium gates: sets the subscription tier to Gold, enables every feature entitlement with unlimited limits, turns on every remote feature flag (including AI/Labs flags and per-feature Superwall entitlements), and unlocks the pre-login tier. Day One's server-issued entitlement is unchanged, so features the server validates per account (AI summaries, daily chat, sync/backup) may still be refused for a free account.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.dayoneapp.dayone",
+          "name": "Day One",
+          "description": null,
+          "apkFileType": "XAPK_REQUIRED",
+          "appIconColor": "#44C0FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "2026.25",
+              "versionCodes": {
+                "ARM64_V8A": 730,
+                "ARMEABI_V7A": 730,
+                "X86_64": 730,
+                "X86": 730
+              },
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]
